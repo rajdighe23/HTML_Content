@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Hello RAJ1</h1>
+    <h2>HELLO RAJ2</h2>
+    <h3>HELLO RAJ3</h3>
+    <h4>HELLO RAJ4</h4>
+    <h5>HELLO RAJ5</h5>
+    <h6>HELLO RAJ6</h6>
+
+    <h1>Virat Kohli:</h1>
+
+    <p>Virat Kohli is a King.</p>
+
+    <pre>
+ This is a pre 
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, asperiores.
+    </pre>
+
+    <div>
+      <h2>heading</h2>
+      <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+        Necessitatibus, voluptatibus!
+      </p>
+    </div>
+    <span>This is span tag1</span>
+    <span>This is span tag2</span>
+
+    <!-- block level element -->
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <div>div 1</div>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <pre>This is pre             tag</pre>
+    <div>div2</div>
+
+    <!-- <img src="absolute path" alt="">
+    <img src="relative path" alt=""> -->
+
+    <!-- formatting tags -->
+    <b>Lorem ipsum dolor sit amet.</b> <br />
+    <strong
+      >Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis,
+      nostrum?</strong
+    >
+    <br />
+
+    <i>This makes the text in Italic style</i> <br />
+    <em>This makes the text in Italic style</em> <br />
+
+    <u>This will give underline</u> <br />
+    <ins>This will give underline</ins> <br />
+
+    <del>This is del tag</del> <br />
+    <mark>This is mark tag</mark> <br />
+
+    <h2>H<sub>2</sub>O</h2>
+    <br />
+    <h1>10<sup>2</sup></h1>
+
+    <center><h1>hello world</h1></center>
+    <q>This will give quotes</q>
+
+    <a href="https:/www.google.com">click here</a>
+    <a href="" target="_blank"><h1>click here</h1></a>
+    <a href="" target="_self"><img src="" alt="" /></a>
+
+    <p lang="ru"></p>
+    <h1 lang="mr"></h1>
+
+    <h1 lang="ur" dir="rtl"></h1>
+
+    <marquee
+      behavior="alternate"
+      direction="right"
+      loop=""
+      scrollamount=""
+      height="500px"
+      width="500px"
+      ><h1>Offer 30% for all the products</h1></marquee
+    >
+    <marquee behavior="alternate" direction="right" loop="5" scrollamount="">
+      <img src="" alt="" height="300px" width="300px" />
+    </marquee>
+    <h1>Cricketers:</h1>
+    <!-- type=1.disc 2.circle 3.square 4.null -->
+    <ul type="">
+      <li>Sachin Tendulkar</li>
+      <li>MS Dhoni</li>
+      <li>Virat Kohli</li>
+      <li>Rohit Sharma</li>
+    </ul>
+
+    <table id="table" border="1" cellpadding="10px" cellspacing="">
+      <tr>
+        <th>ID</th>
+        <th>Student Name</th>
+        <th>Percentage</th>
+      </tr>
+      <tr>
+        <td rowspan="2">121</td>
+        <td>Virat</td>
+        <td>100</td>
+      </tr>
+      <tr>
+        <td>122</td>
+        <td colspan="2">Rohit</td>
+        <td>90</td>
+      </tr>
+      <tr>
+        <td>123</td>
+        <td>Sachin</td>
+        <td>70</td>
+      </tr>
+      <tr>
+        <td>124</td>
+        <td>Samson</td>
+        <td>60</td>
+      </tr>
+      <tr>
+        <td>125</td>
+        <td>Jadeja</td>
+        <td>36</td>
+      </tr>
+    </table>
+
+    <!-- get==receive  post==send used inside method -->
+
+    <h1>Log In</h1>
+    <form action="" method="get">
+      <label for="username">Enter Username: </label>
+      <input type="text" placeholder="Enter Username" id="username" /> <br />
+      <br />
+      <label for="password">Enter Password:</label>
+      <input type="password" placeholder="Enter Passwords" id="password" />
+      <br />
+      <br />
+      <button type="submit">LogIn</button>
+      <button type="reset">Reset</button>
+      <!-- <button type="button"></button> We dont use it -->
+    </form>
+
+    <h1>Sign Up</h1>
+    <form>
+      <label for="name">Enter Your Name</label>
+      <input type="text" id="name" required /> <br />
+      <br />
+      <label for="username">Enter Username</label>
+      <input type="text" id="username" required /> <br />
+      <br />
+      <label for="password">Enter Password</label>
+      <input type="password" id="password" required /> <br />
+      <br />
+      <label for="email">Enter Email</label>
+      <input type="email" id="email" /> <br />
+      <br />
+      <label for="DOB">Enter DOB:</label>
+      <input type="date" id="DOB" /> <br />
+      <br />
+      <!-- <label for="gender">Select Gender</label> -->
+      <h6>Select Gender</h6>
+      <input type="radio" name="gender" value="male" />Male
+      <input type="radio" name="gender" value="female" />Female
+      <input type="radio" name="gender" value="others" />Others <br />
+      <br />
+      <h6 id="courses">Enter Courses</h6>
+      <input type="checkbox" name="courses" value="React" />React
+      <input type="checkbox" name="courses" value="JavaScript" />JavaScript
+      <input type="checkbox" name="courses" value="Java" />Java
+      <input type="checkbox" name="courses" value="Python" />Python
+      <input type="checkbox" name="courses" value="C++" />C++ <br />
+      <br />
+      <label for="url">Enter GitHub URL</label>
+      <input type="url" id="url" /> <br />
+      <br />
+      <label for="file">Choose File</label>
+      <input type="file" id="file" /> <br />
+      <br />
+      <label for="search">Search</label>
+      <input type="search" id="search" /> <br />
+      <br />
+      <label for="Percentage">Enter Percentage</label>
+      <input type="range" id="Percentage" min="35" max="100" />
+      <h1 id="mark">35</h1>
+      <br />
+      <br />
+      <button type="submit">Submit</button>
+      <input type="Reset" />
+    </form>
+
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.1685559921593!2d72.97435167452299!3d19.187838948453358!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b94155f98d61%3A0x223b1fe0dd257c4b!2sQSpiders%20Mumbai%20Thane!5e0!3m2!1sen!2sin!4v1697452178641!5m2!1sen!2sin"
+      width="600"
+      height="450"
+      style="border: 0"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+  </body>
+</html>
